@@ -23,7 +23,7 @@ type Feature = {
 const features: Feature[] = [
   {
     icon: LineChart,
-    title: "Live Trading Room",
+    title: "Live Training",
     desc: "Watch expert traders execute real setups in Indian and global markets every session.",
   },
   {
