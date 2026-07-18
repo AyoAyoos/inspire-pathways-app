@@ -77,14 +77,12 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Lovable App" },
-      { name: "description", content: "Lovable Generated Project" },
-      { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Lovable App" },
-      { property: "og:description", content: "Lovable Generated Project" },
+      { title: "ExpertAction Academy — Premium Trading Mentorship" },
+      { name: "description", content: "India's premium trading academy — live consultancy, mentorship and structured courses from 20-year market veterans." },
+      { property: "og:title", content: "ExpertAction Academy" },
+      { property: "og:description", content: "Elite trading education and consultancy for the next generation of professional traders." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:site", content: "@Lovable" },
     ],
     links: [
       {
