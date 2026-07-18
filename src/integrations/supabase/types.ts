@@ -14,7 +14,78 @@ export type Database = {
   }
   public: {
     Tables: {
-      [_ in never]: never
+      hero_slides: {
+        Row: {
+          background_image_url: string
+          badge_text: string
+          created_at: string
+          description: string
+          display_order: number
+          foreground_image_url: string
+          highlighted_text: string
+          id: string
+          is_active: boolean
+          primary_button_text: string
+          primary_button_url: string
+          secondary_button_text: string
+          secondary_button_url: string
+          stat1_label: string
+          stat1_value: string
+          stat2_label: string
+          stat2_value: string
+          stat3_label: string
+          stat3_value: string
+          title: string
+          updated_at: string
+        }
+        Insert: {
+          background_image_url?: string
+          badge_text?: string
+          created_at?: string
+          description?: string
+          display_order?: number
+          foreground_image_url?: string
+          highlighted_text?: string
+          id?: string
+          is_active?: boolean
+          primary_button_text?: string
+          primary_button_url?: string
+          secondary_button_text?: string
+          secondary_button_url?: string
+          stat1_label?: string
+          stat1_value?: string
+          stat2_label?: string
+          stat2_value?: string
+          stat3_label?: string
+          stat3_value?: string
+          title?: string
+          updated_at?: string
+        }
+        Update: {
+          background_image_url?: string
+          badge_text?: string
+          created_at?: string
+          description?: string
+          display_order?: number
+          foreground_image_url?: string
+          highlighted_text?: string
+          id?: string
+          is_active?: boolean
+          primary_button_text?: string
+          primary_button_url?: string
+          secondary_button_text?: string
+          secondary_button_url?: string
+          stat1_label?: string
+          stat1_value?: string
+          stat2_label?: string
+          stat2_value?: string
+          stat3_label?: string
+          stat3_value?: string
+          title?: string
+          updated_at?: string
+        }
+        Relationships: []
+      }
     }
     Views: {
       [_ in never]: never
