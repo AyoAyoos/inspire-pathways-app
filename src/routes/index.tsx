@@ -24,38 +24,6 @@ export const Route = createFileRoute("/")({
   component: HomePage,
 });
 
-const features = [
-  {
-    icon: LineChart,
-    title: "Live Trading Room",
-    desc: "Watch expert traders execute real setups in Indian and global markets every session.",
-  },
-  {
-    icon: ShieldCheck,
-    title: "Risk-First Framework",
-    desc: "Master position sizing, stop placement and portfolio hedging before chasing returns.",
-  },
-  {
-    icon: Zap,
-    title: "Algo & Systems",
-    desc: "Backtest and deploy rule-based strategies with our vetted algorithmic playbooks.",
-  },
-  {
-    icon: Users,
-    title: "Private Community",
-    desc: "Peer network of 15,000+ traders sharing setups, journals and psychology wins.",
-  },
-  {
-    icon: Target,
-    title: "1-on-1 Mentorship",
-    desc: "Personalized coaching calls with senior mentors to fix leaks in your process.",
-  },
-  {
-    icon: Award,
-    title: "Certified Curriculum",
-    desc: "Structured tracks recognized across capital markets — beginner to advanced.",
-  },
-];
 
 const testimonials = [
   {
