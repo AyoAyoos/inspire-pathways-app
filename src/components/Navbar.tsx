@@ -88,7 +88,7 @@ export function Navbar() {
             <div className="flex items-center gap-3">
               <Button
                 asChild
-                className="hidden sm:inline-flex bg-primary hover:bg-[var(--primary-hover)] text-primary-foreground font-semibold rounded-full px-6 shadow-[0_6px_24px_-6px_rgba(16,185,129,0.7)]"
+                className="hidden sm:inline-flex bg-primary hover:bg-primary-hover text-primary-foreground font-semibold rounded-full px-6 shadow-[0_6px_24px_-6px_rgba(16,185,129,0.7)]"
               >
                 <Link to="/contact">Get Started</Link>
               </Button>
