@@ -63,22 +63,7 @@ function HomePage() {
               repeatable process — under one roof.
             </p>
           </div>
-          <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {features.map((f) => (
-              <div
-                key={f.title}
-                className="group relative rounded-2xl border border-border bg-card p-7 hover:border-primary/50 transition-all hover:-translate-y-1"
-              >
-                <div className="grid h-12 w-12 place-items-center rounded-xl bg-accent/15 text-accent">
-                  <f.icon className="h-6 w-6" />
-                </div>
-                <h3 className="mt-5 text-lg font-semibold">{f.title}</h3>
-                <p className="mt-2 text-sm text-muted-foreground leading-relaxed">
-                  {f.desc}
-                </p>
-              </div>
-            ))}
-          </div>
+          <FeaturesCarousel />
         </div>
       </section>
 
