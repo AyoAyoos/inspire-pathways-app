@@ -2,7 +2,6 @@ import { useEffect, useState, useCallback } from "react";
 import { Link } from "@tanstack/react-router";
 import { ChevronLeft, ChevronRight, ArrowRight, Sparkles } from "lucide-react";
 import { heroSlides } from "@/data/heroSlides";
-import mentorAsset from "@/assets/mentor.png.asset.json";
 import { cn } from "@/lib/utils";
 
 export function HeroSlider() {
