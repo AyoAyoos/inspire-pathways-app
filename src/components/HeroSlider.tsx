@@ -57,17 +57,6 @@ export function HeroSlider() {
       <div className="pointer-events-none absolute bottom-0 right-0 hidden md:flex items-end justify-end w-1/2 h-full">
         <div className="relative h-[105%] w-full flex items-end justify-end">
           <div className="absolute inset-0 bg-gradient-to-l from-primary/20 via-transparent to-transparent blur-3xl" />
-          <img
-            src={mentorAsset.url}
-            alt="Lead mentor at ExpertAction Academy"
-            className="relative z-10 h-[95%] w-auto object-contain object-bottom drop-shadow-[0_25px_60px_rgba(16,185,129,0.35)]"
-            style={{
-              maskImage:
-                "radial-gradient(ellipse 90% 90% at 50% 55%, black 70%, transparent 100%)",
-              WebkitMaskImage:
-                "radial-gradient(ellipse 90% 90% at 50% 55%, black 70%, transparent 100%)",
-            }}
-          />
         </div>
       </div>
 
