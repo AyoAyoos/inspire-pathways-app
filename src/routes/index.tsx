@@ -1,16 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import {
-  ShieldCheck,
-  Zap,
-  LineChart,
-  Users,
-  Target,
-  Award,
-  ArrowRight,
-  Star,
-  Quote,
-} from "lucide-react";
+import { ArrowRight, Star, Quote } from "lucide-react";
 import { HeroSlider } from "@/components/HeroSlider";
+import { FeaturesCarousel } from "@/components/FeaturesCarousel";
 import { SiteLayout } from "@/components/SiteLayout";
 
 export const Route = createFileRoute("/")({
@@ -33,38 +24,6 @@ export const Route = createFileRoute("/")({
   component: HomePage,
 });
 
-const features = [
-  {
-    icon: LineChart,
-    title: "Live Trading Room",
-    desc: "Watch expert traders execute real setups in Indian and global markets every session.",
-  },
-  {
-    icon: ShieldCheck,
-    title: "Risk-First Framework",
-    desc: "Master position sizing, stop placement and portfolio hedging before chasing returns.",
-  },
-  {
-    icon: Zap,
-    title: "Algo & Systems",
-    desc: "Backtest and deploy rule-based strategies with our vetted algorithmic playbooks.",
-  },
-  {
-    icon: Users,
-    title: "Private Community",
-    desc: "Peer network of 15,000+ traders sharing setups, journals and psychology wins.",
-  },
-  {
-    icon: Target,
-    title: "1-on-1 Mentorship",
-    desc: "Personalized coaching calls with senior mentors to fix leaks in your process.",
-  },
-  {
-    icon: Award,
-    title: "Certified Curriculum",
-    desc: "Structured tracks recognized across capital markets — beginner to advanced.",
-  },
-];
 
 const testimonials = [
   {
@@ -104,22 +63,7 @@ function HomePage() {
               repeatable process — under one roof.
             </p>
           </div>
-          <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {features.map((f) => (
-              <div
-                key={f.title}
-                className="group relative rounded-2xl border border-border bg-card p-7 hover:border-primary/50 transition-all hover:-translate-y-1"
-              >
-                <div className="grid h-12 w-12 place-items-center rounded-xl bg-accent/15 text-accent">
-                  <f.icon className="h-6 w-6" />
-                </div>
-                <h3 className="mt-5 text-lg font-semibold">{f.title}</h3>
-                <p className="mt-2 text-sm text-muted-foreground leading-relaxed">
-                  {f.desc}
-                </p>
-              </div>
-            ))}
-          </div>
+          <FeaturesCarousel />
         </div>
       </section>
 
