@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowRight, Star, Quote } from "lucide-react";
+import { ArrowRight, Quote } from "lucide-react";
 import { HeroSlider } from "@/components/HeroSlider";
 import { FeaturesCarousel } from "@/components/FeaturesCarousel";
 import { SiteLayout } from "@/components/SiteLayout";
@@ -7,40 +7,28 @@ import { SiteLayout } from "@/components/SiteLayout";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "ExpertAction Academy — Master The Markets" },
+      { title: "ExpertAction® Share Market Trading Academy — Price Action. Precision Execution." },
       {
         name: "description",
         content:
-          "Premium trading mentorship, live consultancy and structured courses for serious investors. Learn from 20-year market veterans.",
+          "ExpertAction® — Price Action Trading Academy in Pune. From Beginner to Market Expert with 11 Copyrighted Entry Setups by Mangesh Waghmare.",
       },
-      { property: "og:title", content: "ExpertAction Academy" },
+      { property: "og:title", content: "ExpertAction® Share Market Trading Academy" },
       {
         property: "og:description",
         content:
-          "Elite trading education and consultancy for the next generation of professional traders.",
+          "Price Action. Precision Execution. From Beginner to Market Expert.",
       },
     ],
   }),
   component: HomePage,
 });
 
-
-const testimonials = [
-  {
-    name: "Rahul Mehta",
-    role: "Full-time Trader",
-    body: "The mentorship transformed my consistency. Within 8 months I turned a hobby into a full-time income stream.",
-  },
-  {
-    name: "Priya Kapoor",
-    role: "Options Trader",
-    body: "Best decision I made this year. The risk framework alone saved me lakhs during volatile weeks.",
-  },
-  {
-    name: "Arjun Shah",
-    role: "Swing Trader",
-    body: "Clear, structured and no fluff. The team genuinely cares about your growth as a trader.",
-  },
+const highlights = [
+  "Copyright 11 Entry Set up",
+  "Micro SL",
+  "Start Your Journey to Financial Success Today!",
+  "अर्थसाक्षर आणि अर्थसक्षम मराठी पाऊल आर्थिक सक्षमतेकडे",
 ];
 
 function HomePage() {
@@ -48,20 +36,73 @@ function HomePage() {
     <SiteLayout>
       <HeroSlider />
 
-      {/* Features */}
+      {/* Author Quotes / Intro */}
+      <section className="py-24 relative">
+        <div className="absolute inset-0 bg-gradient-to-b from-transparent via-card/30 to-transparent" />
+        <div className="relative mx-auto max-w-6xl px-6 grid gap-6 md:grid-cols-2">
+          <div className="rounded-3xl border border-border bg-card p-8 lg:p-10">
+            <div className="inline-flex items-center gap-2 rounded-full bg-primary/10 border border-primary/20 px-3 py-1 text-[10px] font-semibold text-primary uppercase tracking-widest">
+              लेखकाचे विचार
+            </div>
+            <Quote className="mt-6 h-8 w-8 text-primary/50" />
+            <p
+              lang="mr"
+              className="mt-4 text-lg leading-relaxed text-foreground"
+            >
+              "यशस्वी ट्रेडिंग हे बाजाराचा अंदाज लावण्यावर अवलंबून नसून योग्य
+              नियोजन, जोखीम नियंत्रण आणि शिस्तबद्ध अंमलबजावणीवर आधारित असते."
+            </p>
+            <div className="mt-6 pt-6 border-t border-border text-sm text-muted-foreground">
+              — Mangesh Balasaheb Waghmare, Founder
+            </div>
+          </div>
+          <div className="rounded-3xl border border-primary/30 bg-gradient-to-br from-primary/10 via-card to-card p-8 lg:p-10">
+            <div className="inline-flex items-center gap-2 rounded-full bg-accent/15 border border-accent/30 px-3 py-1 text-[10px] font-semibold text-accent uppercase tracking-widest">
+              ध्येय
+            </div>
+            <Quote className="mt-6 h-8 w-8 text-accent/60" />
+            <p
+              lang="mr"
+              className="mt-4 text-lg leading-relaxed text-foreground"
+            >
+              "शिस्तबद्ध ट्रेडिंग, प्रभावी रिस्क मॅनेजमेंट आणि संरचित ट्रेडिंग
+              पद्धतींच्या माध्यमातून ट्रेडर्सना आर्थिक बाजारपेठेत दीर्घकालीन
+              यश."
+            </p>
+            <div className="mt-6 pt-6 border-t border-border text-sm text-muted-foreground">
+              ExpertAction® Academy
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Features / Why Choose Us */}
       <section className="py-24 relative">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
-          <div className="max-w-2xl">
+          <div className="max-w-3xl">
             <span className="text-xs font-semibold uppercase tracking-widest text-primary">
               Why choose us
             </span>
             <h2 className="mt-3 text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight">
-              Built for traders who take the craft seriously.
+              Copyright 11 Entry Set up. Micro SL. Start Your Journey to
+              Financial Success Today!
             </h2>
-            <p className="mt-4 text-muted-foreground">
-              Everything you need to move from random trades to a disciplined,
-              repeatable process — under one roof.
+            <p
+              lang="mr"
+              className="mt-4 text-lg text-accent"
+            >
+              अर्थसाक्षर आणि अर्थसक्षम — मराठी पाऊल आर्थिक सक्षमतेकडे.
             </p>
+            <div className="mt-6 flex flex-wrap gap-2">
+              {highlights.map((h) => (
+                <span
+                  key={h}
+                  className="inline-flex items-center rounded-full border border-border bg-card px-3 py-1.5 text-xs text-muted-foreground"
+                >
+                  {h}
+                </span>
+              ))}
+            </div>
           </div>
           <FeaturesCarousel />
         </div>
@@ -71,10 +112,10 @@ function HomePage() {
       <section className="py-16 border-y border-border bg-card/30">
         <div className="mx-auto max-w-7xl px-6 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
           {[
-            { n: "15,000+", l: "Active Students" },
-            { n: "₹500Cr+", l: "Capital Traded" },
-            { n: "92%", l: "Retention Rate" },
-            { n: "20 Yrs", l: "Mentor Experience" },
+            { n: "1,500+", l: "Students Trained" },
+            { n: "11", l: "Copyrighted Setups" },
+            { n: "Since 2019", l: "Established" },
+            { n: "ISBN Author", l: "978-81-19064-07-6" },
           ].map((s) => (
             <div key={s.l}>
               <div className="text-3xl lg:text-4xl font-bold text-primary">
@@ -88,45 +129,6 @@ function HomePage() {
         </div>
       </section>
 
-      {/* Testimonials */}
-      <section className="py-24">
-        <div className="mx-auto max-w-7xl px-6">
-          <div className="text-center max-w-2xl mx-auto">
-            <span className="text-xs font-semibold uppercase tracking-widest text-primary">
-              Testimonials
-            </span>
-            <h2 className="mt-3 text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight">
-              Loved by traders across India.
-            </h2>
-          </div>
-          <div className="mt-14 grid gap-6 md:grid-cols-3">
-            {testimonials.map((t) => (
-              <div
-                key={t.name}
-                className="rounded-2xl border border-border bg-card p-8 relative"
-              >
-                <Quote className="h-8 w-8 text-primary/40" />
-                <p className="mt-4 text-foreground leading-relaxed">{t.body}</p>
-                <div className="mt-6 flex items-center gap-3 pt-6 border-t border-border">
-                  <div className="grid h-11 w-11 place-items-center rounded-full bg-primary/15 text-primary font-semibold">
-                    {t.name[0]}
-                  </div>
-                  <div>
-                    <div className="text-sm font-semibold">{t.name}</div>
-                    <div className="text-xs text-muted-foreground">{t.role}</div>
-                  </div>
-                  <div className="ml-auto flex gap-0.5 text-accent">
-                    {[...Array(5)].map((_, i) => (
-                      <Star key={i} className="h-3.5 w-3.5 fill-current" />
-                    ))}
-                  </div>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* CTA */}
       <section className="py-24">
         <div className="mx-auto max-w-6xl px-6">
@@ -134,11 +136,11 @@ function HomePage() {
             <div className="absolute -top-20 left-1/2 -translate-x-1/2 h-56 w-96 rounded-full bg-primary/30 blur-3xl" />
             <div className="relative">
               <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight max-w-2xl mx-auto">
-                Ready to trade like a professional?
+                From Beginner to Market Expert.
               </h2>
               <p className="mt-4 text-muted-foreground max-w-xl mx-auto">
-                Join our next cohort and get lifetime access to the community,
-                live rooms, and mentor Q&amp;A.
+                Join ExpertAction® and learn Price Action, Risk Management and
+                the 11 Copyrighted Entry Setups directly from the author.
               </p>
               <div className="mt-8 flex flex-wrap justify-center gap-4">
                 <Link
