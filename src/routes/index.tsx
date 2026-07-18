@@ -1,16 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import {
-  ShieldCheck,
-  Zap,
-  LineChart,
-  Users,
-  Target,
-  Award,
-  ArrowRight,
-  Star,
-  Quote,
-} from "lucide-react";
+import { ArrowRight, Star, Quote } from "lucide-react";
 import { HeroSlider } from "@/components/HeroSlider";
+import { FeaturesCarousel } from "@/components/FeaturesCarousel";
 import { SiteLayout } from "@/components/SiteLayout";
 
 export const Route = createFileRoute("/")({
